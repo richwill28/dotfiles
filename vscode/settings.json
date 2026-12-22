@@ -1,22 +1,53 @@
 {
-  "[latex]": {
-    "editor.defaultFormatter": "James-Yu.latex-workshop",
-    "editor.wordWrap": "on"
-  },
-  "[markdown]": {
-    "editor.wordWrap": "on"
-  },
-  "debug.allowBreakpointsEverywhere": true,
-  "editor.cursorSmoothCaretAnimation": "on",
-  "editor.formatOnPaste": false,
-  "editor.formatOnSave": true,
-  "editor.formatOnType": false,
-  "editor.rulers": [80],
-  "editor.stickyScroll.enabled": true,
-  "latex-workshop.formatting.latex": "tex-fmt",
-  "latex-workshop.formatting.tex-fmt.args": ["--wraplen", "80"],
-  "rust-analyzer.rustc.source": "discover",
-  "rust-analyzer.workspace.symbol.search.scope": "workspace_and_dependencies",
-  "workbench.colorTheme": "Dracula Theme",
-  "workbench.iconTheme": "material-icon-theme"
+    "claudeCode.newLook": true,
+    "claudeCode.hideOnboarding": true,
+    "editor.cursorBlinking": "smooth",
+    "editor.cursorSmoothCaretAnimation": "on",
+    "editor.minimap.enabled": false,
+    "editor.smoothScrolling": true,
+    "extensions.ignoreRecommendations": true,
+    "files.insertFinalNewline": true,
+    "files.trimFinalNewlines": true,
+    "files.trimTrailingWhitespace": true,
+    "formattingToggle.affects": ["editor.formatOnSave"],
+    "latex-workshop.bibtex-fields.sort.enabled": true,
+    "latex-workshop.bibtex-format.sort.enabled": true,
+    "latex-workshop.formatting.latex": "tex-fmt",
+    "latex-workshop.intellisense.subsuperscript.enabled": true,
+    "latex-workshop.latex.outDir": "%DIR%/build",
+    "latex-workshop.linting.chktex.enabled": true,
+    "latex-workshop.view.pdf.zoom": "page-width",
+    "lean4.alwaysAskBeforeInstallingLeanVersions": false,
+    "python.analysis.autoImportCompletions": true,
+    "python.analysis.inlayHints.callArgumentNames": "all",
+    "python.analysis.inlayHints.functionReturnTypes": true,
+    "python.analysis.inlayHints.variableTypes": true,
+    "python.analysis.typeCheckingMode": "strict",
+    "remote.autoForwardPortsSource": "hybrid",
+    "ruff.configurationPreference": "filesystemFirst",
+    "ruff.lineLength": 100,
+    "terminal.integrated.cursorBlinking": true,
+    "terminal.integrated.cursorStyle": "line",
+    "terminal.integrated.fontFamily": "MesloLGS NF",
+    "terminal.integrated.scrollback": 10000,
+    "terminal.integrated.smoothScrolling": true,
+    "workbench.colorTheme": "Dracula Theme",
+    "workbench.list.smoothScrolling": true,
+    "yozora.defaultTheme": "dracula",
+    "[bibtex]": {
+        "editor.defaultFormatter": "James-Yu.latex-workshop",
+        "editor.wordWrap": "on"
+    },
+    "[latex]": {
+        "editor.defaultFormatter": "James-Yu.latex-workshop",
+        "editor.rulers": [100],
+        "editor.wordWrap": "on"
+    },
+    "[python]": {
+        "editor.defaultFormatter": "charliermarsh.ruff",
+        "editor.rulers": [100]
+    },
+    "[rust]": {
+        "editor.rulers": [100]
+    }
 }

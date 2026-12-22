@@ -1,0 +1,39 @@
+[
+    {
+        "inherit": "english",
+        "whitelist": [
+            "dialog.-sign", "sign.-dialog",
+            "%f[%a]full%f[%A].-sign", "sign.-%f[%a]full%f[%A]",
+            "dialog.-s%s*&%s*s", "%f[%a]full%f[%A].-s%s*&%s*s"
+        ],
+        "blacklist": [
+            "forced", "commentary", "non[%s_%-]*dialog", "no%s+dialog", "foreign%s+parts?",
+            "no%s+sign", "without%s+sign", "w/o%s*sign", "dialog%a*[%s_%-]+only",
+            "signs?%s+only", "songs?%s+only"
+        ]
+    },
+    {
+        "inherit": "^",
+        "whitelist": ["%f[%a]full%f[%A]", "%f[%a]dialog"]
+    },
+    {
+        "id": "english",
+        "alang": ["*", "no"],
+        "slang": ["^eng?$", "^eng?%-"],
+        "condition": "not sub.forced",
+        "blacklist": [
+            "forced", "commentary", "non[%s_%-]*dialog", "no%s+dialog", "foreign%s+parts?",
+            "%f[%a]signs?%f[%A]", "%f[%a]songs?%f[%A]", "%f[%a]s%s*&%s*s%f[%A]",
+            "dialog%a*[%s_%-]+only"
+        ]
+    },
+    {
+        "inherit": "english",
+        "whitelist": ["no%s+sign", "without%s+sign", "w/o%s*sign", "dialog%a*[%s_%-]+only"],
+        "blacklist": ["forced", "commentary", "non[%s_%-]*dialog", "no%s+dialog", "foreign%s+parts?"]
+    },
+    {
+        "alang": ["*", "no"],
+        "slang": "no"
+    }
+]
